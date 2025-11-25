@@ -1,0 +1,53 @@
+.post-item {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.post-title {
+  color: #333;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+  flex: 1;
+}
+
+.post-id {
+  background: #007bff;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+.post-body {
+  color: #666;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.post-footer {
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+  text-align: right;
+}
+
+.read-more-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+}

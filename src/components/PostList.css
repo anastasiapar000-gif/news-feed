@@ -1,0 +1,64 @@
+.post-list {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.post-list h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.post-count {
+  text-align: center;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.posts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.loading-container {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
+
+.spinner {
+  border: 3px solid #ddd;
+  border-top: 3px solid #007bff;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 15px;
+}
+
+.error-container {
+  text-align: center;
+  padding: 30px 20px;
+  background: #ffe6e6;
+  border: 1px solid #ffcccc;
+  border-radius: 5px;
+  margin: 20px;
+}
+
+.error-container h3 {
+  color: #d63031;
+  margin-bottom: 10px;
+}
+
+.retry-button {
+  background: #d63031;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
